@@ -1,0 +1,8 @@
+<odoo>
+    <record id="stock_dashboard_action" model="ir.actions.act_window">
+        <field name="name">Dashboard Stock</field>
+        <field name="res_model">stock.product</field>
+        <field name="view_mode">kanban</field>
+        <field name="help">Vue Dashboard des produits</field>
+    </record>
+</odoo>
